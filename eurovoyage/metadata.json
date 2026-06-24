@@ -1,6 +1,0 @@
-{
-  "name": "EuroVoyage 欧洲旅行与省钱智能攻略",
-  "description": "智能欧洲旅行规划与廉航铁道比价助手，提供全欧洲省钱出行路线、深度定制攻略及避坑指南。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
